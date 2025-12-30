@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Homepage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color:#333;
+    }
+
+    header{
+        background:#fff;
+        padding:15px 40px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h2{
+        margin:0;
+        color:#667eea;
+    }
+
+    header a{
+        text-decoration:none;
+        background:#667eea;
+        color:white;
+        padding:8px 16px;
+        border-radius:6px;
+        font-size:14px;
+    }
+
+    .container{
+        text-align:center;
+        margin-top:100px;
+    }
+
+    .card{
+        background:white;
+        width:350px;
+        margin:auto;
+        padding:30px;
+        border-radius:12px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .card h1{
+        margin-bottom:10px;
+        color:#333;
+    }
+
+    .card p{
+        color:#666;
+        font-size:15px;
+    }
+
+    .buttons{
+        margin-top:25px;
+    }
+
+    .buttons a{
+        display:inline-block;
+        margin:8px;
+        padding:10px 20px;
+        border-radius:8px;
+        text-decoration:none;
+        color:white;
+        background:#764ba2;
+        font-size:14px;
+    }
+
+    footer{
+        margin-top:80px;
+        text-align:center;
+        color:white;
+        font-size:13px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Project</h2>
+    <a href="logout.php">Logout</a>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h1>Welcome 👋</h1>
+        <p>
+            You have successfully logged in.<br>
+            This is your homepage.
+        </p>
+
+        <div class="buttons">
+            <a href="#">Profile</a>
+            <a href="#">Dashboard</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 | Designed by You 💜
+</footer>
+
+</body>
+</html>
